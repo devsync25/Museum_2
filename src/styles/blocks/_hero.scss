@@ -1,0 +1,111 @@
+.hero {
+  color: $c-white;
+  background: $c-background;
+
+  &__inner {
+    @include grid;
+
+    padding-top: 50px;
+
+    @include on-tablet {
+      padding-top: 100px;
+    }
+
+    @include on-desktop {
+      padding-top: 90px;
+    }
+  }
+
+  &__content {
+    @include span(2, 6, 6);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 40px;
+
+    @include on-tablet {
+      margin-bottom: 60px;
+    }
+
+    @include on-desktop {
+      grid-row: 1;
+      align-self: stretch;
+      margin-bottom: 0;
+      padding-bottom: 50px;
+    }
+  }
+
+  &__date {
+    @extend %text-additional;
+
+    margin-bottom: 10px;
+  }
+
+  &__title {
+    @extend %h1;
+
+    margin-bottom: 30px;
+  }
+
+  &__text {
+    @extend %text-additional;
+
+    max-width: 280px;
+    margin-bottom: 40px;
+
+    @include on-tablet {
+      margin-bottom: 50px;
+    }
+
+    @include on-desktop {
+      max-width: 420px;
+      margin-bottom: 80px;
+    }
+  }
+
+  &__period {
+    @extend %h6;
+
+    display: none;
+
+    @include on-desktop {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+
+      width: 100%;
+      margin-top: auto;
+
+      &::after {
+        content: '';
+
+        flex: 1;
+
+        height: 1px;
+
+        opacity: 0.5;
+        background: $c-white;
+      }
+    }
+  }
+
+  &__image {
+    grid-column: 1 / -1;
+    place-self: end center;
+    max-width: 244px;
+    height: auto;
+
+    @include on-tablet {
+      justify-self: center;
+      max-width: 460px;
+    }
+
+    @include on-desktop {
+      grid-column: 7 / span 6;
+      grid-row: 1;
+      justify-self: stretch;
+      max-width: none;
+    }
+  }
+}

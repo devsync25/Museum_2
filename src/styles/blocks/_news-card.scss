@@ -1,0 +1,34 @@
+.news-card {
+  display: flex;
+  flex-direction: column;
+
+  &__image {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    margin-bottom: 16px;
+    object-fit: cover;
+
+    @include on-desktop {
+      aspect-ratio: 1 / 1;
+    }
+  }
+
+  &__date {
+    @extend %text-additional;
+
+    margin-bottom: 4px;
+    color: $c-black;
+  }
+
+  &__title {
+    @extend %h5;
+
+    margin-bottom: 16px;
+  }
+
+  &__text {
+    @extend %text-additional;
+
+    color: $c-gray;
+  }
+}
