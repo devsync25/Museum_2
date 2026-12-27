@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>NAMU</title>
+    <link
+      rel="icon"
+      href="/Museum_2/assets/favicon-BZrUHcTU.svg"
+      type="image/svg+xml"
+    />
+    <script type="module" crossorigin src="/Museum_2/assets/index-DvYhLMJx.js"></script>
+    <link rel="stylesheet" crossorigin href="/Museum_2/assets/index-3cxouW3B.css">
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <a
+            href="#"
+            class="header__logo"
+            aria-label="NAMU, на головну"
+          >
+            <img
+              src="data:image/svg+xml,%3csvg%20width='124'%20height='37'%20viewBox='0%200%20124%2037'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M21.96%206.216V26.16L7.66799%206.216H3.23999V31.416H6.83999V10.932L21.6%2031.416H25.56V6.216H21.96Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M51.977%206.216V11.004C49.889%208.088%2046.649%206%2042.941%206C35.669%206%2030.413%2011.4%2030.413%2018.816C30.413%2026.232%2035.669%2031.632%2042.941%2031.632C46.649%2031.632%2049.889%2029.544%2051.977%2026.628V31.416H55.469V6.216H51.977ZM43.085%2028.32C37.937%2028.32%2034.193%2024.324%2034.193%2018.816C34.193%2013.308%2037.937%209.312%2043.085%209.312C48.233%209.312%2051.977%2013.308%2051.977%2018.816C51.977%2024.324%2048.233%2028.32%2043.085%2028.32Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M91.8309%206.216H86.6829L76.9629%2027.168L67.2069%206.216H61.9509V31.416H65.5509V10.896L75.0549%2031.416H78.6549L88.2309%2010.716V31.416H91.8309V6.216Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M108.922%2031.776C115.186%2031.776%20119.902%2027.204%20119.902%2021.12V6.216H116.302V21.12C116.302%2025.224%20113.134%2028.32%20108.922%2028.32C104.71%2028.32%20101.542%2025.224%20101.542%2021.12V6.216H97.9425V21.12C97.9425%2027.204%20102.658%2031.776%20108.922%2031.776Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+              alt="NAMU"
+              class="header__logo-img"
+            />
+          </a>
+
+          <div class="header__actions">
+            <button
+              class="header__burger"
+              type="button"
+              aria-label="Відкрити меню"
+              aria-expanded="false"
+              aria-controls="menu"
+            >
+              <svg
+                width="25"
+                height="20"
+                viewBox="0 0 25 20"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 7 H20 M4 12 H20 M4 17 H20"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+
+            <button
+              class="header__lang"
+              type="button"
+              aria-label="Мова сайту"
+            >
+              UA
+              <svg
+                width="10"
+                height="7"
+                viewBox="0 0 10 7"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 4.5 L6 7.5 L9 4.5"
+                  stroke="currentColor"
+                  stroke-width="1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav
+      class="menu"
+      id="menu"
+    >
+      <div class="container menu__container">
+        <div class="menu__top">
+          <a
+            href="#"
+            class="menu__logo"
+            aria-label="NAMU, на головну"
+          >
+            <img
+              src="data:image/svg+xml,%3csvg%20width='124'%20height='37'%20viewBox='0%200%20124%2037'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M21.96%206.216V26.16L7.66799%206.216H3.23999V31.416H6.83999V10.932L21.6%2031.416H25.56V6.216H21.96Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M51.977%206.216V11.004C49.889%208.088%2046.649%206%2042.941%206C35.669%206%2030.413%2011.4%2030.413%2018.816C30.413%2026.232%2035.669%2031.632%2042.941%2031.632C46.649%2031.632%2049.889%2029.544%2051.977%2026.628V31.416H55.469V6.216H51.977ZM43.085%2028.32C37.937%2028.32%2034.193%2024.324%2034.193%2018.816C34.193%2013.308%2037.937%209.312%2043.085%209.312C48.233%209.312%2051.977%2013.308%2051.977%2018.816C51.977%2024.324%2048.233%2028.32%2043.085%2028.32Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M91.8309%206.216H86.6829L76.9629%2027.168L67.2069%206.216H61.9509V31.416H65.5509V10.896L75.0549%2031.416H78.6549L88.2309%2010.716V31.416H91.8309V6.216Z'%20fill='%23F1F5F4'/%3e%3cpath%20d='M108.922%2031.776C115.186%2031.776%20119.902%2027.204%20119.902%2021.12V6.216H116.302V21.12C116.302%2025.224%20113.134%2028.32%20108.922%2028.32C104.71%2028.32%20101.542%2025.224%20101.542%2021.12V6.216H97.9425V21.12C97.9425%2027.204%20102.658%2031.776%20108.922%2031.776Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+              alt="NAMU"
+              class="menu__logo-img"
+            />
+          </a>
+          <div class="menu__actions">
+            <button
+              class="menu__close"
+              type="button"
+              aria-label="Закрити меню"
+              aria-controls="menu"
+            >
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 22 22"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 5 L19 19 M19 5 L5 19"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <button
+              class="menu__lang"
+              type="button"
+              aria-label="Мова сайту"
+            >
+              UA
+              <svg
+                width="10"
+                height="7"
+                viewBox="0 0 10 7"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 4.5 L6 7.5 L9 4.5"
+                  stroke="currentColor"
+                  stroke-width="1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu__inner">
+          <div class="menu__content">
+            <div class="menu__info">
+              <div class="menu__info-block">
+                <span class="menu__label">Розклад сьогодні:</span>
+                <span class="menu__value">12:00 - 19:00</span>
+              </div>
+
+              <div class="menu__info-block">
+                <span class="menu__label">Адреса:</span>
+                <span class="menu__value">Київ, вул. М. Грушевського, 6</span>
+              </div>
+            </div>
+
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a
+                  href="#exhibitions"
+                  class="menu__link"
+                >
+                  Актуальні виставки
+                </a>
+              </li>
+
+              <li class="menu__item">
+                <a
+                  href="#events"
+                  class="menu__link"
+                >
+                  Найближчі події
+                </a>
+              </li>
+              <li class="menu__item">
+                <a
+                  href="#news"
+                  class="menu__link"
+                >
+                  Новини
+                </a>
+              </li>
+            </ul>
+
+            <a
+              href="#plan"
+              class="button button--primary menu__button"
+            >
+              Купити квиток
+            </a>
+          </div>
+          <picture class="menu__picture">
+            <source
+              media="(min-width: 1280px)"
+              srcset="/Museum_2/assets/menu-desktop-C9xZxias.webp"
+            />
+            <img
+              src="/Museum_2/assets/menu-tablet-BLdmsN4X.webp"
+              alt=""
+              class="menu__image"
+              loading="lazy"
+            />
+          </picture>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__inner">
+            <div class="hero__content">
+              <p class="hero__date">10 серпня - 10 листопада</p>
+              <h1 class="hero__title">Мистецтво XIX - XX ст.</h1>
+              <p class="hero__text">
+                Внесок українських митців у світову культуру 19-20 ст.
+              </p>
+              <a
+                href="#plan"
+                class="button button--primary hero__button"
+              >
+                Купити квиток
+              </a>
+              <p class="hero__period">10.08 - 10.10</p>
+            </div>
+
+            <img
+              src="/Museum_2/assets/hero-BWC-Ofzq.webp"
+              alt="Портрет дівчини в червоній пов'язці"
+              class="hero__image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="exhibitions"
+        id="exhibitions"
+      >
+        <div class="container">
+          <div class="exhibitions__inner">
+            <h2 class="exhibitions__title">Актуальні виставки</h2>
+            <ul class="exhibitions__list">
+              <li class="exhibitions__item">
+                <article class="card">
+                  <img
+                    src="/Museum_2/assets/angel-qwePn1zE.webp"
+                    alt="Скульптура ангела"
+                    class="card__image"
+                    loading="lazy"
+                  />
+                  <div class="card__body">
+                    <span class="card__date">11.07 - 22.09</span>
+                    <h3 class="card__title">Кураторська виставка “Ангели”</h3>
+                    <p class="card__text">
+                      Виставковий проект «Ангели» – знакова подія для
+                      української культури і водночас наймасштабніший...
+                    </p>
+                    <a
+                      href="#plan"
+                      class="button button--primary card__button"
+                    >
+                      Купити квиток
+                    </a>
+                  </div>
+                </article>
+              </li>
+
+              <li class="exhibitions__item">
+                <article class="card">
+                  <img
+                    src="/Museum_2/assets/portrait-DKqS4Q5v.webp"
+                    alt="Портрет чоловіка з бородою."
+                    class="card__image"
+                    loading="lazy"
+                  />
+                  <div class="card__body">
+                    <span class="card__date">Діє постійно</span>
+                    <h3 class="card__title">Мистецтво ХХ ст. — XXI ст.</h3>
+                    <p class="card__text">
+                      Знакові роботи Алли Горської, Миколи Самокиша, Федора
+                      Кричевського та інших митців.
+                    </p>
+                    <a
+                      href="#plan"
+                      class="button button--primary card__button"
+                    >
+                      Купити квиток
+                    </a>
+                  </div>
+                </article>
+              </li>
+            </ul>
+
+            <a
+              href="#"
+              class="button button--secondary exhibitions__archive"
+            >
+              Архів виставок
+              <span
+                class="button__icon"
+                aria-hidden="true"
+              ></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="events"
+        id="events"
+      >
+        <div class="container">
+          <div class="events__inner">
+            <h2 class="events__title">Найближчі події</h2>
+
+            <ul class="events__list">
+              <li class="events__item">
+                <article class="card card--event">
+                  <img
+                    src="/Museum_2/assets/event-1-CWicXTJS.webp"
+                    alt="Павло Гудімов в окулярах"
+                    class="card__image"
+                    loading="lazy"
+                  />
+                  <div class="card__body">
+                    <span class="card__date">14.08 о 13:00</span>
+                    <h3 class="card__title">
+                      Кураторські екскурсії від Павла Гудімова
+                    </h3>
+                    <p class="card__text">
+                      Таємниці підготовки, історії експонатів, магія дійства до
+                      і в момент вашої присутності – розгортатиметься...
+                    </p>
+                    <a
+                      href="#plan"
+                      class="button button--primary card__button"
+                    >
+                      Зареєструватись
+                    </a>
+                  </div>
+                </article>
+              </li>
+              <li class="events__item">
+                <article class="card card--event">
+                  <img
+                    src="/Museum_2/assets/event-2-jG9ELEfz.webp"
+                    alt="Жінка біля скульптури в залі музею"
+                    class="card__image"
+                    loading="lazy"
+                  />
+                  <div class="card__body">
+                    <span class="card__date">16.08 о 13:00</span>
+                    <h3 class="card__title">
+                      Майстер-клас “Подорож до Австралії”
+                    </h3>
+                    <p class="card__text">
+                      Цієї неділі о 14:00 на арт-мандрівників чекає останній
+                      пункт кругосвітньої подорожі - Австралія.
+                    </p>
+                    <a
+                      href="#plan"
+                      class="button button--primary card__button"
+                    >
+                      Зареєструватись
+                    </a>
+                  </div>
+                </article>
+              </li>
+            </ul>
+
+            <a
+              href="#"
+              class="button button--secondary events__calendar"
+            >
+              Календар подій
+              <span
+                class="button__icon"
+                aria-hidden="true"
+              ></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="plan"
+        id="plan"
+      >
+        <img
+          src="/Museum_2/assets/plan-BDSVHpfm.webp"
+          alt="Портрет жінки в профіль"
+          class="plan__image"
+          loading="lazy"
+        />
+
+        <div class="container">
+          <div class="plan__inner">
+            <h2 class="plan__title">
+              Сплануйте
+              <br />
+              візит до музею
+            </h2>
+            <p class="plan__text">
+              Оберіть зручний день, зареєструйтесь на події, що цікавлять,
+              купіть квиток заздалегідь, щоб ніщо не завадило вам
+              насолоджуватись мистецтвом
+            </p>
+            <a
+              href="#exhibitions"
+              class="button button--primary plan__button"
+            >
+              Почати
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="news"
+        id="news"
+      >
+        <div class="container">
+          <div class="news__inner">
+            <h2 class="news__title">Новини</h2>
+            <ul class="news__list">
+              <li class="news__item">
+                <article class="news-card">
+                  <img
+                    src="/Museum_2/assets/news-1-DikyhGoW.webp"
+                    alt="Три картини в рамках на мармуровому столі"
+                    class="news-card__image"
+                    loading="lazy"
+                  />
+
+                  <time
+                    datetime="2019-08-09"
+                    class="news-card__date"
+                  >
+                    9 серпня 2019
+                  </time>
+                  <h3 class="news-card__title">Оголошення переможця</h3>
+                  <p class="news-card__text">
+                    Друзі, сьогодні п'ятниця! А це означає, що час оголосити
+                    переможця розіграшу...
+                  </p>
+                </article>
+              </li>
+
+              <li class="news__item">
+                <article class="news-card">
+                  <picture>
+                    <source
+                      media="(min-width: 1280px)"
+                      srcset="/Museum_2/assets/news-2-DiiWOJMW.webp"
+                    />
+                    <img
+                      src="/Museum_2/assets/news-2-mobile-DLwyADte.webp"
+                      alt="Ілюстрація кота з дитячої мальованки"
+                      class="news-card__image"
+                      loading="lazy"
+                    />
+                  </picture>
+
+                  <time
+                    datetime="2019-08-09"
+                    class="news-card__date"
+                  >
+                    9 серпня 2019
+                  </time>
+                  <h3 class="news-card__title">Міжнародний день котів</h3>
+                  <p class="news-card__text">
+                    Музей з левами не може просто так взяти і пропустити
+                    Міжнародний день котів!
+                  </p>
+                </article>
+              </li>
+            </ul>
+
+            <a
+              href="#"
+              class="button button--secondary news__all"
+            >
+              Усі новини
+              <span
+                class="button__icon"
+                aria-hidden="true"
+              ></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="subscribe"
+        id="subscribe"
+      >
+        <div class="container">
+          <div class="subscribe__inner">
+            <h2 class="subscribe__title">Підпишіться на дайджест</h2>
+            <p class="subscribe__text">
+              Першими дізнавайтесь про новини музею та розіграші, отримуйте
+              запрошення на події та читайте статті від кураторів
+            </p>
+
+            <form
+              action="#"
+              class="subscribe__form"
+            >
+              <input
+                type="email"
+                class="subscribe__input"
+                placeholder="e-mail"
+                name="email"
+                aria-label="Ваш e-mail"
+                required
+              />
+
+              <button
+                type="submit"
+                class="button button--primary subscribe__button"
+              >
+                Підписатись
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div class="footer__column footer__contacts">
+            <h2 class="footer__title">Контакти</h2>
+            <address class="footer__address">
+              Київ,
+              <br />
+              вул. М. Грушевського, 6
+              <br />
+              тел.
+              <a
+                class="footer__link"
+                href="tel:+380442787454"
+              >
+                278-74-54, 278-74-54
+              </a>
+              <br />
+              <a
+                class="footer__link"
+                href="mailto:info@namu.kiev.ua"
+              >
+                info@namu.kiev.ua
+              </a>
+            </address>
+
+            <ul class="footer__socials">
+              <li>
+                <a
+                  href="https://www.facebook.com"
+                  class="footer__social"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M7.90909%2010.9434V20H11.5455V10.9434H14.2727L15%207.16981H11.5455V4.5283C11.5455%203.96226%2012.0909%203.39623%2012.6364%203.39623H15V0H10.8182C9.90909%200%207.90909%201.32075%207.90909%203.39623V7.16981H5V10.9434H7.90909Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                    alt="Facebook"
+                  />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://twitter.com"
+                  class="footer__social"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M3.78947%2015.9669C2.94737%2016.4548%200.912281%2016.4412%200%2016.3734C0.421053%2016.78%203.57895%2018%206.52632%2018C9.47368%2018%2011.5789%2017.5934%2015.1579%2014.3408C18.0211%2011.7387%2018.3158%207.971%2018.1053%206.41244L20%204.37953H18.3158L19.3684%202.34663C18.5965%202.82095%2017.0105%203.64763%2016.8421%203.15973C16.6316%202.54986%2013.6842%201.12682%2011.1579%202.75314C9.13684%204.0542%209.47368%205.80257%209.68421%207.22553C5.89474%206.81902%201.05263%202.75314%201.05263%202.75314C-0.122503%204.86053%201.46337%207.41233%202.09911%208.43529L2.10526%208.4452L0.631579%208.03862C0.631579%209.82757%202.31579%2011.0881%203.15789%2011.6978H1.89474C2.56842%2013.4867%204.70175%2014.4761%205.68421%2014.7471C5.40351%2014.9504%204.63158%2015.479%203.78947%2015.9669Z'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                    alt="Twitter"
+                  />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://telegram.org"
+                  class="footer__social"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M7.62887%2017.4639L10.9278%2014.2887L16.4948%2019.0515L20%200L0%208.16495L5.56701%2010.8866L7.62887%2017.4639ZM8.0412%2015.6495V12.0207L16.4948%203.85572L6.18553%2010.433L8.0412%2016.1031V15.6495Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                    alt="Telegram"
+                  />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://www.instagram.com"
+                  class="footer__social"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M1%2014.2442V3.56977C1%202.38372%202.38372%201%203.76744%201H15.2326C16.814%201%2018%202.5814%2018%204.36047V15.0349C18%2016.2209%2017.0116%2018%2014.8372%2018H4.95349C2.77907%2018%201%2016.4186%201%2014.2442ZM9.50003%206.54189C7.8663%206.54189%206.54189%207.8663%206.54189%209.50003C6.54189%2011.1338%207.8663%2012.4582%209.50003%2012.4582C11.1338%2012.4582%2012.4582%2011.1338%2012.4582%209.50003C12.4582%207.8663%2011.1338%206.54189%209.50003%206.54189ZM5.34189%209.50003C5.34189%207.20356%207.20356%205.34189%209.50003%205.34189C11.7965%205.34189%2013.6582%207.20356%2013.6582%209.50003C13.6582%2011.7965%2011.7965%2013.6582%209.50003%2013.6582C7.20356%2013.6582%205.34189%2011.7965%205.34189%209.50003ZM14.0466%205.5465C14.5924%205.5465%2015.035%205.10399%2015.035%204.55813C15.035%204.01226%2014.5924%203.56976%2014.0466%203.56976C13.5007%203.56976%2013.0582%204.01226%2013.0582%204.55813C13.0582%205.10399%2013.5007%205.5465%2014.0466%205.5465Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23F1F5F4'/%3e%3c/svg%3e"
+                    alt="Instagram"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__column footer__schedule">
+            <h2 class="footer__title">Розклад роботи</h2>
+            <ul class="footer__list">
+              <li>ПН: вихідний</li>
+              <li>ВТ: вихідний</li>
+              <li>СР: 10:00 - 17:00</li>
+              <li>ЧТ: 10:00 - 17:00</li>
+              <li>ПТ: 12:00 - 19:00</li>
+              <li>СБ: 11:00 - 18:00</li>
+              <li>НД: 10:00 - 17:00</li>
+            </ul>
+          </div>
+
+          <nav class="footer__column footer__menu">
+            <h2 class="footer__title">Головна</h2>
+            <ul class="footer__nav">
+              <li>
+                <a
+                  class="footer__link"
+                  href="#exhibitions"
+                >
+                  Виставки
+                </a>
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="#events"
+                >
+                  Події
+                </a>
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="#news"
+                >
+                  Новини
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <p class="footer__copy">© 2010 — 2020</p>
+          <p class="footer__terms">
+            <a
+              class="footer__link"
+              href="#"
+            >
+              Privacy
+            </a>
+            —
+            <a
+              class="footer__link"
+              href="#"
+            >
+              Terms
+            </a>
+          </p>
+          <a
+            class="footer__up"
+            href="#"
+            aria-label="Нагору"
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
